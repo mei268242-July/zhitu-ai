@@ -1,0 +1,16 @@
+[
+  {"name":"ADSL","aliases":["ADSL"],"type":"方法"},
+  {"name":"ADSL2","aliases":["ADSL2"],"type":"方法"},
+  {"name":"ADSL2+","aliases":["ADSL2+"],"type":"方法"},
+  {"name":"DMT调制技术","aliases":["DMT调制技术","离散多音调DMT"],"type":"方法"},
+  {"name":"HFC网","aliases":["HFC网","光纤同轴混合网"],"type":"方法"},
+  {"name":"CATV网","aliases":["CATV网","有线电视网CATV"],"type":"方法"},
+  {"name":"SONET","aliases":["SONET","同步光纤网"],"type":"模型"},
+  {"name":"SDH","aliases":["SDH","同步数字系列"],"type":"模型"},
+  {"name":"PCM体制","aliases":["PCM体制","脉码调制PCM"],"type":"方法"},
+  {"name":"频分复用","aliases":["频分复用","FDM"],"type":"方法"},
+  {"name":"时分复用","aliases":["时分复用","TDM"],"type":"方法"},
+  {"name":"波分复用","aliases":["波分复用","WDM"],"type":"方法"},
+  {"name":"密集波分复用","aliases":["密集波分复用","DWDM"],"type":"方法"},
+  {"name":"码分复用","aliases":["码分复用","CDMA"],"type":"方法"}
+]

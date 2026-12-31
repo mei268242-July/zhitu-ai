@@ -1,0 +1,76 @@
+# ============================================================
+# A10 课程知识图谱系统 - .gitignore
+# ============================================================
+
+# ── 环境变量（含密钥，绝对不能提交）──
+.env
+.env.*
+!.env.example
+
+# ── Python ──
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+venv/
+.venv/
+
+# ── IDE ──
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ── OS ──
+.DS_Store
+Thumbs.db
+
+# ── 上传文件（运行时产生）──
+backend/uploads/
+
+# ── 日志 ──
+*.log
+backend/lab_debug.log
+backend/server_stdout.txt
+backend/server_stderr.txt
+
+# ── Docker ──
+docker-compose.override.yml
+
+# ── 临时文件 ──
+.merge_audit_*/
+.tmp_doc_audit/
+_docx_review_plan/
+.workbuddy/
+tmp/
+backend/nul
+backend/_check_out.txt
+backend/_imp.txt
+backend/backend_test.txt
+
+# ── 本地数据库备份（可能包含账号哈希或业务数据）──
+backend/db_backups/
+文档交付/视频录制工作区_20261008/
+
+# ── Node（前端）──
+node_modules/
+.pnpm-store/
+vue-frontend/dist/
+vue-frontend/dist-ssr/
+vue-frontend/tmp/
+*.local
+
+# ── 测试产物 ──
+playwright-report/
+test-results/
+coverage/
+.vue-test-utils/
+
+# 本地审查与构建产物
+.tmp_*/
+.pytest_cache/
+
+# 生成的交付文件和原件备份不进入源码仓库
+/outputs/

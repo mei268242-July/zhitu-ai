@@ -1,0 +1,104 @@
+# 计算机网络关系判定范例库（清洗版）
+#
+# 规则：CONTAINS / SUB_CONCEPT 均为父→子；PREREQUISITE 为先学→后学。
+# PREREQUISITE 必须有明确教学顺序证据，技术依赖或同句出现不能自动视为前置知识。
+
+### 范例1：SUB_CONCEPT - 模型分层
+文档片段："OSI参考模型的七层从低到高依次是物理层、数据链路层、网络层、传输层、会话层、表示层和应用层。"
+抽取结果：
+{"source":"OSI参考模型","target":"物理层","relType":"SUB_CONCEPT","evidence":"OSI参考模型的七层从低到高依次是物理层、数据链路层、网络层、传输层、会话层、表示层和应用层。"}
+
+### 范例2：SUB_CONCEPT - 分类
+文档片段："计算机网络有三种核心交换方式：电路交换、报文交换和分组交换。"
+抽取结果：
+{"source":"核心交换方式","target":"电路交换","relType":"SUB_CONCEPT","evidence":"计算机网络有三种核心交换方式：电路交换、报文交换和分组交换。"}
+
+### 范例3：CONTAINS - 组成
+文档片段："网络协议三要素包括语法、语义和时序。"
+抽取结果：
+{"source":"网络协议三要素","target":"语法","relType":"CONTAINS","evidence":"网络协议三要素包括语法、语义和时序。"}
+
+### 范例4：CONTAINS - 报文结构
+文档片段："UDP首部包含源端口、目的端口、长度和检验和四个字段。"
+抽取结果：
+{"source":"UDP首部","target":"源端口","relType":"CONTAINS","evidence":"UDP首部包含源端口、目的端口、长度和检验和四个字段。"}
+
+### 范例5：APPLICATION - 协议应用
+文档片段："DNS协议用于将域名解析为IP地址。"
+抽取结果：
+{"source":"DNS协议","target":"域名解析","relType":"APPLICATION","evidence":"DNS协议用于将域名解析为IP地址。"}
+
+### 范例6：APPLICATION - 机制应用
+文档片段："数据链路层使用CRC进行差错检测。"
+抽取结果：
+{"source":"数据链路层","target":"CRC差错检测","relType":"APPLICATION","evidence":"数据链路层使用CRC进行差错检测。"}
+
+### 范例7：APPLICATION - 邮件协议
+文档片段："电子邮件系统使用SMTP发送邮件，并通过MIME扩展非ASCII内容。"
+抽取结果：
+{"source":"电子邮件系统","target":"SMTP协议","relType":"APPLICATION","evidence":"电子邮件系统使用SMTP发送邮件，并通过MIME扩展非ASCII内容。"}
+
+### 范例8：CONTRASTS_WITH - 协议对比
+文档片段："TCP提供面向连接的可靠服务，而UDP提供无连接的尽力交付服务。"
+抽取结果：
+{"source":"TCP协议","target":"UDP协议","relType":"CONTRASTS_WITH","evidence":"TCP提供面向连接的可靠服务，而UDP提供无连接的尽力交付服务。"}
+
+### 范例9：CONTRASTS_WITH - 交换方式
+文档片段："电路交换需要预留资源，分组交换则按需共享链路。"
+抽取结果：
+{"source":"电路交换","target":"分组交换","relType":"CONTRASTS_WITH","evidence":"电路交换需要预留资源，分组交换则按需共享链路。"}
+
+### 范例10：EXTENDS_FROM - 协议演进
+文档片段："HTTPS是在HTTP基础上加入TLS加密与认证形成的安全协议。"
+抽取结果：
+{"source":"HTTPS协议","target":"HTTP协议","relType":"EXTENDS_FROM","evidence":"HTTPS是在HTTP基础上加入TLS加密与认证形成的安全协议。"}
+
+### 范例11：RELATED_TO - 对应关系
+文档片段："TCP/IP网络接口层对应OSI的物理层和数据链路层。"
+抽取结果：
+{"source":"TCP/IP网络接口层","target":"OSI物理层与数据链路层","relType":"RELATED_TO","evidence":"TCP/IP网络接口层对应OSI的物理层和数据链路层。"}
+
+### 范例12：RELATED_TO - 地址映射
+文档片段："ARP协议负责将IP地址解析为MAC地址。"
+抽取结果：
+{"source":"IP地址","target":"MAC地址","relType":"RELATED_TO","evidence":"ARP协议负责将IP地址解析为MAC地址。"}
+
+### 范例13：PREREQUISITE - 明确学习顺序
+文档片段："理解子网划分的前提是掌握IP地址的结构。"
+抽取结果：
+{"source":"IP地址结构","target":"子网划分","relType":"PREREQUISITE","evidence":"理解子网划分的前提是掌握IP地址的结构。"}
+
+### 范例14：PREREQUISITE - 明确先学要求
+文档片段："在学习HTTP协议之前，应先掌握TCP连接的工作原理。"
+抽取结果：
+{"source":"TCP连接","target":"HTTP协议","relType":"PREREQUISITE","evidence":"在学习HTTP协议之前，应先掌握TCP连接的工作原理。"}
+
+### 范例15：SUB_CONCEPT - 路由协议分类
+文档片段："内部网关协议包括RIP、OSPF和IS-IS。"
+抽取结果：
+{"source":"内部网关协议","target":"RIP协议","relType":"SUB_CONCEPT","evidence":"内部网关协议包括RIP、OSPF和IS-IS。"}
+
+### 反例1：共现不等于前置
+文档片段："IPSec、SSL/TLS、PGP和SAVI都是网络安全相关机制。"
+禁止结果：SAVI → IPSec PREREQUISITE
+原因：只是并列共现，没有明确学习顺序。
+
+### 反例2：组成关系不能反向
+文档片段："数据链路层使用CRC完成差错检测。"
+禁止结果：CRC差错检测 → 数据链路层 PREREQUISITE
+正确方向：数据链路层 → CRC差错检测 APPLICATION
+
+### 反例3：系统与协议不能反向包含
+文档片段："电子邮件系统使用SMTP和MIME。"
+禁止结果：SMTP/MIME → 电子邮件系统 CONTAINS
+正确方向：电子邮件系统 → SMTP/MIME APPLICATION
+
+### 反例4：不同分类维度不能强行包含
+文档片段："物理层涉及传输介质、串行通信和同步方式。"
+禁止结果：传输介质 → 串行通信 CONTAINS
+原因：二者是并列主题，不是组成关系。
+
+### 反例5：技术依赖不自动等于教学前置
+文档片段："物理层为数据链路层提供比特传输服务。"
+禁止结果：物理层 → 数据链路层 PREREQUISITE
+原因：层间服务依赖不等于文档明确规定的学习顺序。

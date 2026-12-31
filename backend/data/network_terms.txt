@@ -1,0 +1,175 @@
+# 标准术语 | 别名（逗号分隔）
+# ── 模型 ──
+OSI参考模型 | OSI七层模型,OSI模型
+TCP/IP参考模型 | TCP/IP四层模型,TCP/IP模型,TCP/IP协议栈
+物理层 | Layer1,L1,OSI物理层
+数据链路层 | Layer2,L2,OSI数据链路层,链路层
+网络层 | Layer3,L3,OSI网络层
+传输层 | Layer4,L4,运输层,OSI传输层
+会话层 | Layer5,L5,OSI会话层
+表示层 | Layer6,L6,OSI表示层
+应用层 | Layer7,L7,OSI应用层
+TCP/IP应用层 | TCP/IP应用层
+TCP/IP传输层 | TCP/IP传输层
+TCP/IP网络层 | TCP/IP网际层,网际层
+TCP/IP网络接口层 | TCP/IP网络接口层,网络接口层,链路层
+# ── 协议 ──
+TCP协议 | TCP,传输控制协议
+UDP协议 | UDP,用户数据报协议
+IP协议 | IP,网际协议
+HTTP协议 | HTTP,超文本传输协议
+HTTPS协议 | HTTPS
+SMTP协议 | SMTP,简单邮件传输协议
+MIME | 通用互联网邮件扩充
+DNS协议 | DNS,域名系统
+IPSec协议 | IPSec,IP安全协议
+SSL/TLS协议 | SSL,TLS,SSL/TLS
+ARP协议 | ARP,地址解析协议
+ICMP协议 | ICMP,网际控制报文协议
+RIP协议 | RIP,路由信息协议
+OSPF协议 | OSPF,开放最短路径优先
+BGP协议 | BGP,边界网关协议
+# ── 安全 ──
+源地址验证 | SAVI,源地址验证SAVI
+PGP | PGP协议,优良保密协议
+防火墙 | 防火墙技术
+入侵检测 | IDS,入侵检测系统
+# ── 机制 ──
+CRC差错检测 | CRC,CRC检错,循环冗余检验
+差错控制 | 检错,纠错
+成帧 | 帧定界,组帧
+分片 | IP分片
+# ── 拓扑 ──
+拓扑结构 | 网络拓扑
+总线拓扑 | 总线型
+星型拓扑 | 星形拓扑,星型
+环形拓扑 | 环形
+网状拓扑 | 网状,mesh
+# ── 交换 ──
+串行通信 | 串行传输
+并行通信 | 并行传输
+同步方式 | 同步传输,异步传输
+电路交换 | 线路交换
+报文交换 | 消息交换
+分组交换 | 包交换
+频分多路复用 | FDM,频分复用
+时分多路复用 | TDM,时分复用
+波分多路复用 | WDM,波分复用
+统计多路复用 | SDM,统计时分复用
+# ── 服务 ──
+面向连接服务 | 面向连接
+无连接服务 | 无连接
+可靠传输 | 可靠交付
+尽力交付 | best-effort,尽力而为
+拥塞控制 | 拥塞管理
+流量控制 | 流控
+# ── 概念 ──
+网络协议三要素 | 语法语义时序
+协议分层 | 分层结构,分层模型
+封装 | 层层封装,Encapsulation
+解封装 | 解封装,De-encapsulation
+协议数据单元 | PDU
+分组 | 数据包,数据报,Packet
+报文 | Message
+路由 | 路由选择,路由转发
+转发 | 存储转发
+# ── 网络架构 ──
+SDN | 软件定义网络
+OpenFlow | 开放流
+# ── 时延 ──
+发送时延 | 传输时延
+传播时延 | 链路传播时延
+排队时延 | 等待时延
+处理时延 | 节点处理时延
+总时延 | 端到端时延
+# ── 性能指标 ──
+带宽 | Bandwidth
+吞吐量 | Throughput
+时延 | 延迟,Latency
+丢包率 | 丢包
+往返时延 | RTT
+# ── 三次握手四次挥手 ──
+三次握手 | TCP三次握手,三次握手过程
+四次挥手 | TCP四次挥手
+SYN洪泛攻击 | SYN Flood
+# ── 网络协议族 ──
+TCP/IP协议族 | TCP/IP协议簇
+互联网协议族 | Internet Protocol Suite
+# ── 端到端 ──
+端到端原则 | end-to-end
+# ── 套接字 ──
+Socket | 套接字,网络套接字
+# ── 端口 ──
+端口号 | 端口
+知名端口 | Well-known port
+# ── 浏览器 ──
+Web浏览器 | 浏览器
+服务器 | Web服务器
+
+# ── 计网期末名词解释补充（2026-08-16）──
+局域网 | LAN,Local Area Networks
+广域网 | WAN,Wide Area Networks
+互联网服务提供商 | ISP,Internet Service Providers
+互联网内容提供商 | ICP,Internet Content Provider
+网络接入点 | NAP,Network Access Point
+开放式系统互联 | OSI,Open System Interconnection
+国际标准化组织 | ISO,International Organization for Standardization
+互联网 | Internet,Internet
+文件传输协议 | FTP,File Transfer Protocol
+普通文件传输协议 | TFTP,Trivial File Transfer Protocol
+反向地址解析协议 | RARP,Reverse Address Resolution Protocol
+动态主机配置协议 | DHCP,Dynamic Host Configuration Protocol
+网络组管理协议 | IGMP,Internet Group Management Protocol
+内部网关协议 | IGP,Interior Gateway Protocols
+外部网关协议 | EGP,Exterior Gateway Protocols
+距离矢量协议 | DVP,Distance Vector Protocols
+链路状态协议 | LSP,Link State Protocols
+内部网关路由协议 | IGRP,Interior Gateway Route Protocol
+增强内部网关路由协议 | EIGRP,Enhanced Interior Gateway Routing Protocol
+点对点协议 | PPP,Point-to-Point Protocol
+高级数据链路控制 | HDLC,High-Level Data Link Control
+综合数字服务网络 | ISDN,Integrated Services Digital Networks
+非对称数字用户线路 | ADSL,Asymmetric Digital Subscriber Line
+同步光纤网 | SONET,Synchronous Optical Network
+同步数字系列 | SDH,Synchronous Digital Hierarchy
+挑战握手认证协议 | CHAP,Challenge Handshake Authentication Protocol
+密码认证协议 | PAP,Password Authentication Protocol
+邮局协议版本3 | POP3,Post Office Protocol version 3
+简单网络管理协议 | SNMP,Simple Network Management Protocol
+生成树协议 | STP,Spanning-Tree Protocol
+码分复用 | CDM,Code Division Multiplexing
+码分多址 | CDMA,Code Division Multiple Access
+逻辑链路控制 | LLC,Logical Link Control
+介质访问控制 | MAC,Media Access Control
+带冲突检测的载波侦听多路访问 | CSMA/CD,Carrier Sense Multiple Access with Collision Detection
+避免冲突的载波侦听多路访问 | CSMA/CA,Carrier Sense Multiple Access with Collision Avoidance
+网卡 | NIC,Network Interface Card
+无屏蔽双绞线 | UTP,Unshielded Twisted Pair
+屏蔽双绞线 | Shielded Twisted Pair,Shielded Twisted Pair
+无线局域网 | WLAN,Wireless Local Area Network
+接入点 | AP,Access Point
+网络地址转换 | NAT,Network Address Translations
+端口地址转换 | PAT,Port Address Translation
+无类域间路由 | CIDR,Classless InterDomain Routing
+可变长度子网掩码 | VLSM,Variable Length Subnet Mask
+虚拟局域网 | VLAN,Virtual Local Area Network
+虚拟专用网络 | VPN,Virtual Private Network
+生存时间 | TTL,Time to Live
+最大报文段长度 | MSS,Maximum Segment Size
+最大传输单位 | MTU,Maximal Transfer Unit
+自动重传请求 | ARQ,Automatic Repeat-reQuest
+访问控制列表 | ACL,Access Control Lists
+确认 | ACK,Acknowledgment
+统一资源定位符 | URL,Uniform Resource Locator
+超文本标记语言 | HTML,HyperText Markup Language
+顶级域 | TLD,Top Level Domain
+帧中继 | Frame Relay,Frame Relay
+水平分割 | Split Horizon,Split Horizon
+数据 | Data,Data
+协议 | Protocol,Protocol
+数据分组 | Data Packets,Data Packets
+单工 | simplex,simplex transmission
+半双工 | half-duplex,half-duplex transmission
+全双工 | full-duplex,full-duplex transmission
+冲突域 | Collision Domain,Collision Domain
+广播域 | Broadcast Domain,Broadcast Domain
